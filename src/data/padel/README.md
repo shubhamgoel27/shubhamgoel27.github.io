@@ -1,7 +1,7 @@
 # WPR match export
 
-Source: World Padel Rating app (api.redpadel.com GraphQL `getMatches`, my user id, no status filter), pulled 2026-12-11.
-The app UI shows only 10 of these 142 matches.
+Source: World Padel Rating app (api.redpadel.com GraphQL `getMatches`, my user id, no status filter), pulled 2026-12-17.
+The app UI shows only 10 of these 146 matches.
 
 `wpr_matches.psv`: pipe-separated. Players are `Name:ratingBefore>ratingAfter` (WPR-s social rating), joined by `+`.
 Sets are teamA-teamB. `winner` is A or B.
@@ -32,6 +32,7 @@ event_id:
 18 Bay Padel Mexicano - Intermediate 3.5-5.99 (Sunnyvale) 11/12
 19 Bay Padel Tournament - December 6th - Treasure Island
 20 INTERMEDIATE Open Play 3.5-5.99 Sunnyvale 12/10
+21 INTERMEDIATE Open Play 3.5-5.99 Sunnyvale 12/17
 
 # Friendlies (not on WPR)
 
