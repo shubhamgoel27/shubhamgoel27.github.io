@@ -80,12 +80,12 @@ export const projects: Project[] = [
   },
   {
     name: "Chandni Chowk Bros",
-    tagline: "An endless runner set in Old Delhi: dodge rickshaws, outsmart monkeys, grab samosas, and make it to the Red Fort. Playable on desktop and mobile.",
-    result: "Playable at shubham.gg/chandni-bros",
-    resultHref: "/chandni-bros/",
-    tags: ["Phaser", "game", "canvas"],
+    tagline: "A monkey has stolen the moon, so Chandni Chowk is just a chowk. Run Old Delhi from sunrise to midnight with one hand, get it back, and send someone a postcard from a street they used to walk.",
+    result: "27 real places, from the spice sacks of Khari Baoli to the Red Fort",
+    resultHref: "/chandni-chowk-bros/",
+    tags: ["Three.js", "WebGL", "Web Audio", "browser game"],
     links: [
-      { label: "Play", href: "/chandni-bros/", raw: true },
+      { label: "Play", href: "/chandni-chowk-bros/", raw: true },
       { label: "GitHub", href: "https://github.com/shubhamgoel27/chandni-chowk-bros" },
     ],
     status: "shipped",
