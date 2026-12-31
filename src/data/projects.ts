@@ -80,8 +80,8 @@ export const projects: Project[] = [
   },
   {
     name: "Chandni Chowk Bros",
-    tagline: "A monkey has stolen the moon, so Chandni Chowk is just a chowk. Run Old Delhi from sunrise to midnight with one hand, get it back, and send someone a postcard from a street they used to walk.",
-    result: "27 real places, from the spice sacks of Khari Baoli to the Red Fort",
+    tagline: "A monkey has stolen the moon, so Chandni Chowk is just a chowk. Run Old Delhi from sunrise to midnight with one hand and get it back, or just take a walk. Then send someone a postcard from a street they used to know.",
+    result: "39 postcards of a real street, from the spice sacks of Khari Baoli to the Red Fort",
     resultHref: "/chandni-chowk-bros/",
     tags: ["Three.js", "WebGL", "Web Audio", "browser game"],
     links: [
